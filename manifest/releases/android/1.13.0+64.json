@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-28T05:29:05+08:00",
+  "platform": "android",
+  "status": "available",
+  "channel": "internal",
+  "versionName": "1.13.0",
+  "versionCode": 64,
+  "displayVersion": "1.13.0+64",
+  "releaseTag": "android-v1.13.0+64",
+  "apkFileName": "sinoway-bms-link-android-v1.13.0+64.apk",
+  "downloadUrl": "https://gitee.com/rupingliu/sinoway-bms-link-releases/releases/download/android-v1.13.0+64/Sinoway%20BMS%20Mate%201.13.0%2064.apk",
+  "downloadMirrors": [
+    {
+      "name": "gitee",
+      "url": "https://gitee.com/rupingliu/sinoway-bms-link-releases/releases/download/android-v1.13.0+64/Sinoway%20BMS%20Mate%201.13.0%2064.apk"
+    },
+    {
+      "name": "github",
+      "url": "https://github.com/RupingLiu/sinoway-bms-link-releases/releases/download/android-v1.13.0%2B64/Sinoway.BMS.Mate.1.13.0%2B64.apk"
+    }
+  ],
+  "sha256": "334ab7b549c51c396130adeda0a0be11bd9518a84ffc790091e007dd53b4aeda",
+  "sizeBytes": 21215233,
+  "minAndroidSdk": 24,
+  "isApkDownloadEnabled": true,
+  "isMandatory": false,
+  "releaseNotes": {
+    "zh-Hans": "蓝牙意外断开后可自动重连并显示进度。加快设备分组、告警筛选和轨迹回放，修复切换设备时数据混用、列表漏项和横屏定位问题。加强参数写入前的权限核对及更新包校验。",
+    "zh-Hant": "藍牙意外中斷後可自動重新連線並顯示進度。加快設備群組統計、警報篩選與軌跡回放，修正切換設備時資料混用、清單漏項與橫向定位問題。加強參數寫入前的權限確認與更新套件驗證。",
+    "en": "Bluetooth now reconnects automatically after an unexpected disconnect and shows progress. Device lists, alarm filters and route playback are faster. Fixes cover mixed device data, missing list entries and landscape controls. Parameter writes and update packages get additional checks."
+  }
+}
