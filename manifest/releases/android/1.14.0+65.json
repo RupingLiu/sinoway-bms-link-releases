@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-30T15:44:25+08:00",
+  "platform": "android",
+  "status": "available",
+  "channel": "internal",
+  "versionName": "1.14.0",
+  "versionCode": 65,
+  "displayVersion": "1.14.0+65",
+  "releaseTag": "android-v1.14.0+65",
+  "apkFileName": "sinoway-bms-link-android-v1.14.0+65.apk",
+  "downloadUrl": "https://gitee.com/rupingliu/sinoway-bms-link-releases/releases/download/android-v1.14.0+65/Sinoway%20BMS%20Mate%201.14.0%2065.apk",
+  "downloadMirrors": [
+    {
+      "name": "gitee",
+      "url": "https://gitee.com/rupingliu/sinoway-bms-link-releases/releases/download/android-v1.14.0+65/Sinoway%20BMS%20Mate%201.14.0%2065.apk"
+    },
+    {
+      "name": "github",
+      "url": "https://github.com/RupingLiu/sinoway-bms-link-releases/releases/download/android-v1.14.0%2B65/Sinoway.BMS.Mate.1.14.0%2B65.apk"
+    }
+  ],
+  "sha256": "49bfb1d1b22d3f6591e6b7091bf70be3190b86e7352707312433fca1792b8617",
+  "sizeBytes": 22423034,
+  "minAndroidSdk": 24,
+  "isApkDownloadEnabled": true,
+  "isMandatory": false,
+  "releaseNotes": {
+    "zh-Hans": "全新界面默认跟随系统，支持手动切换深色和浅色。总览可切换设备，设备列表新增排序和在线率趋势。地图支持日夜切换和逐点回放，单体页新增电压柱状图，写入参数前可逐项核对变更。",
+    "zh-Hant": "全新介面預設跟隨系統，可手動切換深色和淺色。總覽可切換設備，設備清單新增排序與線上率趨勢。地圖支援日夜切換和逐點回放，單體頁新增電壓長條圖，寫入參數前可逐項核對變更。",
+    "en": "The redesigned app follows your system theme by default, with light and dark options. Switch devices in Overview, sort the device list, track online rates, toggle day and night maps, step through routes and compare cell voltages. Review changes before writing parameters."
+  }
+}

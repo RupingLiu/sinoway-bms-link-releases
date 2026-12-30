@@ -32,12 +32,12 @@
 
 | 平台 | 版本 | 主下载 | 备用下载 |
 | --- | --- | --- | --- |
-| Android 7.0+ | **1.13.0+64** | [Gitee 发行版](https://gitee.com/rupingliu/sinoway-bms-link-releases/releases/tag/android-v1.13.0%2B64) | [GitHub Release](https://github.com/RupingLiu/sinoway-bms-link-releases/releases/tag/android-v1.13.0%2B64) |
+| Android 7.0+ | **1.14.0+65** | [Gitee 发行版](https://gitee.com/rupingliu/sinoway-bms-link-releases/releases/tag/android-v1.14.0%2B65) | [GitHub Release](https://github.com/RupingLiu/sinoway-bms-link-releases/releases/tag/android-v1.14.0%2B65) |
 
 APK SHA-256：
 
 ```text
-334ab7b549c51c396130adeda0a0be11bd9518a84ffc790091e007dd53b4aeda
+49bfb1d1b22d3f6591e6b7091bf70be3190b86e7352707312433fca1792b8617
 ```
 
 ### 平台状态
@@ -79,7 +79,7 @@ APK SHA-256：
 
 | 平台 | 版本 | 主要下載 | 備用下載 |
 | --- | --- | --- | --- |
-| Android 7.0+ | **1.13.0+64** | [Gitee 發行版](https://gitee.com/rupingliu/sinoway-bms-link-releases/releases/tag/android-v1.13.0%2B64) | [GitHub Release](https://github.com/RupingLiu/sinoway-bms-link-releases/releases/tag/android-v1.13.0%2B64) |
+| Android 7.0+ | **1.14.0+65** | [Gitee 發行版](https://gitee.com/rupingliu/sinoway-bms-link-releases/releases/tag/android-v1.14.0%2B65) | [GitHub Release](https://github.com/RupingLiu/sinoway-bms-link-releases/releases/tag/android-v1.14.0%2B65) |
 
 ### 平台狀態
 
@@ -113,7 +113,7 @@ This is the official release repository for **Sinoway BMS Mate**. It provides An
 
 | Platform | Version | Primary download | Backup download |
 | --- | --- | --- | --- |
-| Android 7.0+ | **1.13.0+64** | [Gitee Release](https://gitee.com/rupingliu/sinoway-bms-link-releases/releases/tag/android-v1.13.0%2B64) | [GitHub Release](https://github.com/RupingLiu/sinoway-bms-link-releases/releases/tag/android-v1.13.0%2B64) |
+| Android 7.0+ | **1.14.0+65** | [Gitee Release](https://gitee.com/rupingliu/sinoway-bms-link-releases/releases/tag/android-v1.14.0%2B65) | [GitHub Release](https://github.com/RupingLiu/sinoway-bms-link-releases/releases/tag/android-v1.14.0%2B65) |
 
 ### Platform availability
 
